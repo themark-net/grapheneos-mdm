@@ -339,7 +339,7 @@ Cursor Approval is not green. On `e852c6f` the Cursor Approval check concluded `
 
 ## Phase 7.1 — Hygiene
 
-Issue #53. Not Feature GO. Decisions: [docs/ops/AUTONOMOUS-DECISIONS-2026-10-16.md](ops/AUTONOMOUS-DECISIONS-2026-10-16.md). Six follow-ups from #52, in one pull request. The image is an AOSP ATD emulator. Attestation is not asserted. Issue #53 stays open for the Cursor Approval waiver.
+Issue #53 hygiene. Pull request #54 merged. Not Feature GO. Decisions: [docs/ops/AUTONOMOUS-DECISIONS-2026-10-16.md](ops/AUTONOMOUS-DECISIONS-2026-10-16.md). Six follow-ups from #52. The image is an AOSP ATD emulator. Attestation is not asserted. Issue #53 stays open for the Cursor Approval waiver only.
 
 ## Next slice
 

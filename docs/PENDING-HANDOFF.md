@@ -2,15 +2,15 @@
 
 Continuation note for the next harness. Read [docs/ROADMAP.md](ROADMAP.md) for the next slice. Issue **#8** stays closed. Stock GrapheneOS SetupWizard branch 17 still has no 6-tap scanner. That gap is [SetupWizard2 PR #40](https://github.com/GrapheneOS/platform_packages_apps_SetupWizard2/pull/40).
 
-Updated 2026-10-16 on `build/p7-1-hygiene` (Phase 7.1, issue #53). `main` is at `8a7164c` (`8a7164ca86362f01d078f8d29fdbd4e76a16a42d`, Phase 7, PR #52). This file describes the Phase 7.1 branch. It is not merged.
+Updated 2026-12-18 on `cursor/approval-retest-16cf` (Cursor Approval retest for issue #53). `main` is at `ae02f66` (`ae02f668d7971e1cabb96a243bbfca438ab9f2cb`). Phase 7.1 hygiene merged as PR #54 (`feefead`).
 
 ## 1. Tip
 
 | | |
 | --- | --- |
-| Branch before this change | `main` at `8a7164c` (Phase 7, PR #52) |
-| This change | Phase 7.1: hygiene follow-ups from issue #53. Not merged. |
-| Earlier tips | `e43fc37` Phase 5 (PR #48), `4784a79` Phase 3 (#44), `ed62c4a` docs handoff (#43) |
+| Branch before this change | `main` at `ae02f66` (README parked status + Phase 7.1) |
+| This change | Docs-only: mark Phase 7.1 Done, re-trigger Cursor Approval for the #53 waiver |
+| Earlier tips | `feefead` Phase 7.1 (PR #54), `8a7164c` Phase 7 (PR #52), `0c54704` Phase 6 (PR #50) |
 | Ancestor feature | `b5fd229` (`b5fd229f86326b7c428365c8f49b6fb218a6d002`), Android emulator device-owner (#38) |
 
 `49a16c8` is PR #34 (localhost fleet operator page). `ed62c4a` is PR #43 (this handoff's previous tip plus the Feature GO roadmap).
@@ -109,9 +109,9 @@ emulator-policy ran on `e852c6f` and failed: https://github.com/themark-net/grap
 
 ### Hygiene — Phase 7.1
 
-Issue #53. Branch `build/p7-1-hygiene`, based on `main` at `8a7164c`. Decisions: [docs/ops/AUTONOMOUS-DECISIONS-2026-10-16.md](ops/AUTONOMOUS-DECISIONS-2026-10-16.md). Not Feature GO. Not merged.
+Issue #53 hygiene items. Pull request #54 merged to main at `feefead`. Decisions: [docs/ops/AUTONOMOUS-DECISIONS-2026-10-16.md](ops/AUTONOMOUS-DECISIONS-2026-10-16.md). Not Feature GO.
 
-Six follow-ups from #52, in one pull request. The after-false `device_policy` dump must show `UserRestrictionPolicyKey` or a section body, not only the header. `accept_cleared_restriction` saves and restores errexit. The parser exits 2 when it cannot read its input file. An empty `SERIAL=` or `ANDROID_SERIAL=` counts as set for the stub refusal. The image is an AOSP ATD emulator. Attestation is not asserted. Issue #53 stays open for the Cursor Approval waiver.
+Six follow-ups from #52. The after-false `device_policy` dump must show `UserRestrictionPolicyKey` or a section body, not only the header. `accept_cleared_restriction` saves and restores errexit. The parser exits 2 when it cannot read its input file. An empty `SERIAL=` or `ANDROID_SERIAL=` counts as set for the stub refusal. The image is an AOSP ATD emulator. Attestation is not asserted. Issue #53 stays open for the Cursor Approval waiver only. Decisions for the Approval retest: [docs/ops/AUTONOMOUS-DECISIONS-2026-12-18.md](ops/AUTONOMOUS-DECISIONS-2026-12-18.md).
 
 ### Earlier squash merges
 
@@ -145,7 +145,7 @@ Issue #8 stays closed. The wizard gap is upstream SetupWizard2 PR #40, unchanged
 
 Founder draft PR **#42** (`founder-build-babysit/2026-10-05`) is not the next slice. Leave it untouched.
 
-Phase 5 (issue #47) runs the operate script on a GitHub-hosted KVM runner. Phase 6 (issue #49) gates `disallowFactoryReset` on that same job. Phase 7 (issue #51) hardens that job. Pull request #52 merged at `8a7164c`. Phase 7.1 (issue #53) is the hygiene follow-ups, in one pull request. Phase 4, Phase 5, Phase 6, Phase 7, and Phase 7.1 are not Feature GO. After this Phase 7.1 pull request lands, org-can-do work is exhausted. The next step is the founder-only Pixel/GrapheneOS stop. See [docs/ROADMAP.md](ROADMAP.md). No remaining org-can-do slice moves the founder bar. The Phase 3 same-database script on this runner records `chain_invalid`. That is not attestation success.
+Phase 5 (issue #47) runs the operate script on a GitHub-hosted KVM runner. Phase 6 (issue #49) gates `disallowFactoryReset` on that same job. Phase 7 (issue #51) hardens that job. Pull request #52 merged at `8a7164c`. Phase 7.1 hygiene landed as PR #54 (`feefead`). Phase 4 through Phase 7.1 are not Feature GO. Product org-can-do work is exhausted. The open org item is the Cursor Approval waiver on issue #53. The next product step is the founder-only Pixel/GrapheneOS stop. See [docs/ROADMAP.md](ROADMAP.md). No remaining org-can-do slice moves the founder bar. The Phase 3 same-database script on this runner records `chain_invalid`. That is not attestation success.
 
 ## 4. Boundaries
 
@@ -167,6 +167,7 @@ These are the standing limits. Feature work and emulator demos are not frozen.
 - [docs/ops/HANDOFF-p6-factory-reset-2026-10-12.md](ops/HANDOFF-p6-factory-reset-2026-10-12.md) — Phase 6 handoff (`disallowFactoryReset` on that job).
 - [docs/ops/HANDOFF-p7-ci-hardening-2026-10-13.md](ops/HANDOFF-p7-ci-hardening-2026-10-13.md) — Phase 7 handoff (CI hardening). The Cursor Approval waiver stays open on issue #53.
 - [docs/ops/AUTONOMOUS-DECISIONS-2026-10-16.md](ops/AUTONOMOUS-DECISIONS-2026-10-16.md) — Phase 7.1 decisions. Issue #53 stays open for the Cursor Approval waiver.
+- [docs/ops/AUTONOMOUS-DECISIONS-2026-12-18.md](ops/AUTONOMOUS-DECISIONS-2026-12-18.md) — Cursor Approval retest for the #53 waiver.
 - [docs/MTLS.md](MTLS.md) — mTLS check-in, lab `--db`, fleet CA alignment.
 - [docs/SCHEDULING.md](SCHEDULING.md) — WorkManager periodic check-in and `checkin_now`.
 - [docs/design/](design/) — operator journey, wireframes, wipe gate.

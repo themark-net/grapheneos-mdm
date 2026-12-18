@@ -87,13 +87,15 @@ emulator-policy ran on `e852c6f` and failed: https://github.com/themark-net/grap
 
 ### Phase 7.1 — Hygiene
 
-**In progress on this branch.** org-can-do. Issue #53. Not Feature GO. Decisions: [docs/ops/AUTONOMOUS-DECISIONS-2026-10-16.md](ops/AUTONOMOUS-DECISIONS-2026-10-16.md).
+**Done.** org-can-do. Issue #53 hygiene items. Pull request #54 merged to main at `feefead`. Not Feature GO. Decisions: [docs/ops/AUTONOMOUS-DECISIONS-2026-10-16.md](ops/AUTONOMOUS-DECISIONS-2026-10-16.md).
 
-Six follow-ups from #52, in one pull request. The after-false `device_policy` dump must contain `UserRestrictionPolicyKey` or a non-empty indented line under an anchored `Local Policies:` or `Global Policies:` header. A header with no body is not a clear. `policy_restriction.py` exits 2 when it cannot read its input file. `CLEAR_LEG_STUB` refuses `SERIAL=` and `ANDROID_SERIAL=` when those variables are set, including set to empty. The image is an AOSP ATD emulator. Attestation is not asserted. Issue #53 stays open for the Cursor Approval waiver.
+Six follow-ups from #52, in one pull request. The after-false `device_policy` dump must contain `UserRestrictionPolicyKey` or a non-empty indented line under an anchored `Local Policies:` or `Global Policies:` header. A header with no body is not a clear. `policy_restriction.py` exits 2 when it cannot read its input file. `CLEAR_LEG_STUB` refuses `SERIAL=` and `ANDROID_SERIAL=` when those variables are set, including set to empty. The image is an AOSP ATD emulator. Attestation is not asserted. Issue #53 stays open for the Cursor Approval waiver only.
 
 ## Next slice
 
-After this Phase 7.1 pull request lands, org-can-do work is exhausted. The next step is the founder-only Pixel/GrapheneOS stop. No remaining org-can-do slice moves the founder bar.
+Product org-can-do work is exhausted. The next product step is the founder-only Pixel/GrapheneOS stop. No remaining org-can-do slice moves the founder bar.
+
+Open org item: the Cursor Approval waiver on issue #53. #52 and #54 concluded `neutral` with "on-demand usage limit was reached." The retest PR head `e2dda1d` (`e2dda1d2ae3547f5947c1f1a4999383cb154cfa5`) got Cursor Approval **SUCCESS** (agent [bc-8cee2c9b](https://cursor.com/agents/bc-8cee2c9b-d437-481b-95f4-cdfc272bae74)): Approved, no findings, Bugbot did not run. Close #53 when this PR merges. Decisions: [docs/ops/AUTONOMOUS-DECISIONS-2026-12-18.md](ops/AUTONOMOUS-DECISIONS-2026-12-18.md).
 
 The founder bar is the same device-owner check-in loop on a Pixel running GrapheneOS, with `attestationStatus` `ok`. The AOSP ATD emulator does not meet that bar. Putting the Phase 3 same-database script on this runner records `chain_invalid`. That is a record, not attestation progress. Another user restriction does not move the bar. Pixel enroll, fleet CA material, the production control plane, and the license stay in [Founder-needed](#founder-needed). Do not start them from an org harness.
 
