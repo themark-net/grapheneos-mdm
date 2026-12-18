@@ -95,7 +95,7 @@ Six follow-ups from #52, in one pull request. The after-false `device_policy` du
 
 Product org-can-do work is exhausted. The next product step is the founder-only Pixel/GrapheneOS stop. No remaining org-can-do slice moves the founder bar.
 
-Open org item: the Cursor Approval waiver on issue #53. #52 and #54 concluded `neutral` with "on-demand usage limit was reached." This docs PR re-triggers the Approval check so that limit can be re-tested. Do not close #53 until Cursor Approval is green on a PR head and findings are triaged. Decisions: [docs/ops/AUTONOMOUS-DECISIONS-2026-12-18.md](ops/AUTONOMOUS-DECISIONS-2026-12-18.md).
+Open org item: the Cursor Approval waiver on issue #53. #52 and #54 concluded `neutral` with "on-demand usage limit was reached." The retest PR head `e2dda1d` (`e2dda1d2ae3547f5947c1f1a4999383cb154cfa5`) got Cursor Approval **SUCCESS** (agent [bc-8cee2c9b](https://cursor.com/agents/bc-8cee2c9b-d437-481b-95f4-cdfc272bae74)): Approved, no findings, Bugbot did not run. Close #53 when this PR merges. Decisions: [docs/ops/AUTONOMOUS-DECISIONS-2026-12-18.md](ops/AUTONOMOUS-DECISIONS-2026-12-18.md).
 
 The founder bar is the same device-owner check-in loop on a Pixel running GrapheneOS, with `attestationStatus` `ok`. The AOSP ATD emulator does not meet that bar. Putting the Phase 3 same-database script on this runner records `chain_invalid`. That is a record, not attestation progress. Another user restriction does not move the bar. Pixel enroll, fleet CA material, the production control plane, and the license stay in [Founder-needed](#founder-needed). Do not start them from an org harness.
 

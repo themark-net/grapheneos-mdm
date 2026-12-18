@@ -9,4 +9,4 @@ Cursor Approval retest for issue #53. One line each: choice | alternatives | why
 
 ## Handoff
 
-Main tip before this branch: `ae02f66`. Phase 7.1 hygiene is merged (`feefead`, PR #54). Issue #53 stays open for the Cursor Approval waiver. Draft PR #42 stays untouched. Issue #8 stays closed. Not Feature GO.
+Main tip before this branch: `ae02f66`. Phase 7.1 hygiene is merged (`feefead`, PR #54). Retest head `e2dda1d` got Cursor Approval SUCCESS: https://cursor.com/agents/bc-8cee2c9b-d437-481b-95f4-cdfc272bae74 (Approved; no findings; Bugbot skipped). Close #53 when this PR merges. Draft PR #42 stays untouched. Issue #8 stays closed. Not Feature GO.
