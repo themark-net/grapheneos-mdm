@@ -167,6 +167,7 @@ These are the standing limits. Feature work and emulator demos are not frozen.
 - [docs/ops/HANDOFF-p6-factory-reset-2026-10-12.md](ops/HANDOFF-p6-factory-reset-2026-10-12.md) — Phase 6 handoff (`disallowFactoryReset` on that job).
 - [docs/ops/HANDOFF-p7-ci-hardening-2026-10-13.md](ops/HANDOFF-p7-ci-hardening-2026-10-13.md) — Phase 7 handoff (CI hardening). The Cursor Approval waiver stays open on issue #53.
 - [docs/ops/AUTONOMOUS-DECISIONS-2026-10-16.md](ops/AUTONOMOUS-DECISIONS-2026-10-16.md) — Phase 7.1 decisions. Issue #53 stays open for the Cursor Approval waiver.
+- [docs/ops/AUTONOMOUS-DECISIONS-2026-12-18.md](ops/AUTONOMOUS-DECISIONS-2026-12-18.md) — Cursor Approval retest for the #53 waiver.
 - [docs/MTLS.md](MTLS.md) — mTLS check-in, lab `--db`, fleet CA alignment.
 - [docs/SCHEDULING.md](SCHEDULING.md) — WorkManager periodic check-in and `checkin_now`.
 - [docs/design/](design/) — operator journey, wireframes, wipe gate.
